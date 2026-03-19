@@ -1,0 +1,12 @@
+﻿@{
+	ViewData["Title"] = "Welcome";
+	int i;
+}
+<h2>Welcome!</h2>
+
+<ul>
+	@for(i = 0; i < (int)ViewData["numTimes"]!; i++)
+	{
+		<li>@ViewData["Messages"]</li>
+	}
+</ul>
